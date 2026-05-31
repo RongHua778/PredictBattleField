@@ -1,0 +1,114 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c33a594500380304da12fb4df300badd, type: 3}
+  m_Name: SampleBattleConfig
+  m_EditorClassIdentifier: 
+  maxRounds: 10
+  randomSeed: 12345
+  playerLineup:
+  - id: player-back
+    displayName: A Back
+    team: 1
+    row: 0
+    attack: 31
+    defense: 6
+    speed: 12
+    health: 80
+    skillSlot:
+      skillId: 0
+      kind: 0
+      displayName: None
+      triggerChancePercent: 0
+      range: 0
+      targetCount: 0
+      targetSelection: 0
+  - id: player-middle
+    displayName: A Middle
+    team: 1
+    row: 1
+    attack: 24
+    defense: 8
+    speed: 10
+    health: 100
+    skillSlot:
+      skillId: 0
+      kind: 0
+      displayName: None
+      triggerChancePercent: 0
+      range: 0
+      targetCount: 0
+      targetSelection: 0
+  - id: player-front
+    displayName: A Front
+    team: 1
+    row: 2
+    attack: 18
+    defense: 12
+    speed: 8
+    health: 130
+    skillSlot:
+      skillId: 0
+      kind: 0
+      displayName: None
+      triggerChancePercent: 0
+      range: 0
+      targetCount: 0
+      targetSelection: 0
+  enemyLineup:
+  - id: enemy-back
+    displayName: B Back
+    team: 2
+    row: 0
+    attack: 20
+    defense: 5
+    speed: 13
+    health: 75
+    skillSlot:
+      skillId: 0
+      kind: 0
+      displayName: None
+      triggerChancePercent: 0
+      range: 0
+      targetCount: 0
+      targetSelection: 0
+  - id: enemy-middle
+    displayName: B Middle
+    team: 2
+    row: 1
+    attack: 13
+    defense: 9
+    speed: 11
+    health: 105
+    skillSlot:
+      skillId: 0
+      kind: 0
+      displayName: None
+      triggerChancePercent: 0
+      range: 0
+      targetCount: 0
+      targetSelection: 0
+  - id: enemy-front
+    displayName: B Front
+    team: 2
+    row: 2
+    attack: 11
+    defense: 16
+    speed: 7
+    health: 160
+    skillSlot:
+      skillId: 0
+      kind: 0
+      displayName: None
+      triggerChancePercent: 0
+      range: 0
+      targetCount: 0
+      targetSelection: 0
